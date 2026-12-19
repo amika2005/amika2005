@@ -22,25 +22,7 @@ I'm **Amika Fernando**, a software engineering undergraduate at ICBT Campus, sof
 
 ## The Arsenal
 
-<div align="center">
-
-**BACKEND ENGINEERING**
-
-<img src="https://skillicons.dev/icons?i=php,laravel,java,nodejs,py,spring,flask,fastapi,express&perline=9" alt="PHP, Laravel, Java, Node.js, Python, Spring, Flask, FastAPI, Express" />
-
-**FRONTEND DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,materialui&perline=9" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Redux, Tailwind, Material UI" />
-
-**DATABASES & CLOUD**
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,azure,aws,gcp,firebase,cloudflare&perline=8" alt="MongoDB, MySQL, PostgreSQL, Azure, AWS, GCP, Firebase, Cloudflare" />
-
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode,postman,linux&perline=7" alt="Git, GitHub, Docker, Figma, VS Code, Postman, Linux" />
-
-</div>
+<img src="assets/arsenal.svg" width="100%" alt="The Arsenal — Backend: PHP, Laravel, Java, Node.js, Python, Spring, Flask, FastAPI, Express. Frontend: HTML, CSS, JavaScript, TypeScript, React, Next.js, Redux, Tailwind, Material UI. Databases and cloud: MongoDB, MySQL, PostgreSQL, Azure, AWS, GCP, Firebase, Cloudflare. Tools: Git, GitHub, Docker, Figma, VS Code, Postman, Linux." />
 
 <br />
 <img src="assets/missions.webp" width="100%" alt="Chapter 03 — The Missions" />
